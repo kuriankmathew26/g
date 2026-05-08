@@ -2,6 +2,7 @@ string=input("enter the string")
 shift=int(input("shift value"))
 enresult=""
 deresult=""
+a=10
 while True:
     print("1.encryption\n2decryption,\n3.exit")
     ch=int(input("enter tyhe choice:"))
